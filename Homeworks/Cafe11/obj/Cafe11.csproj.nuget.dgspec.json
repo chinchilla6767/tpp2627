@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\HW1\\Cafe\\Cafe.csproj": {}
+    "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\Cafe11\\Cafe11.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\HW1\\Cafe\\Cafe.csproj": {
+    "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\Cafe11\\Cafe11.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\HW1\\Cafe\\Cafe.csproj",
-        "projectName": "Cafe",
-        "projectPath": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\HW1\\Cafe\\Cafe.csproj",
+        "projectUniqueName": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\Cafe11\\Cafe11.csproj",
+        "projectName": "Cafe11",
+        "projectPath": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\Cafe11\\Cafe11.csproj",
         "packagesPath": "C:\\Users\\Машуня\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\HW1\\Cafe\\obj\\",
+        "outputPath": "C:\\Users\\Машуня\\Documents\\прога\\тпп\\Homeworks\\Cafe11\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
