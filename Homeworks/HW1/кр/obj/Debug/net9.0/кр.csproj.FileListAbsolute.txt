@@ -1,0 +1,15 @@
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\bin\Debug\net9.0\кр.exe
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\bin\Debug\net9.0\кр.deps.json
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\bin\Debug\net9.0\кр.runtimeconfig.json
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\bin\Debug\net9.0\кр.dll
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\bin\Debug\net9.0\кр.pdb
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.AssemblyInfoInputs.cache
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.AssemblyInfo.cs
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.csproj.CoreCompileInputs.cache
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.sourcelink.json
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.dll
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\refint\кр.dll
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.pdb
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\кр.genruntimeconfig.cache
+C:\Users\Машуня\Documents\прога\тпп\Homeworks\HW1\кр\obj\Debug\net9.0\ref\кр.dll
